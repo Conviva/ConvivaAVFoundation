@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/ConvivaAVFoundation.framework/ConvivaAVFoundation</key>
 		<data>
-		Mba0NUJLuJPJwQI4EP/PIDTFSF0=
+		Ywf3iAdjFTnKiZsPSfREs6h79Ec=
 		</data>
 		<key>ios-arm64/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/ConvivaAVFoundation.framework/Info.plist</key>
 		<data>
-		vgVWNsRL3WH4CVvjFHXMrq+HdjU=
+		fh3C4pU9K5z1U1EVZyYqL5CuibM=
 		</data>
 		<key>ios-arm64/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaAVFoundation.framework/Versions/A/ConvivaAVFoundation</key>
 		<data>
-		o/cYHCkgY/pyaxi5KAojtxesrvM=
+		/ePcbxQyVTXI7Z38Du7zAiFrAtc=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaAVFoundation.framework/Versions/A/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaAVFoundation.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		svKMp/89WpLE6MyJDyfbALe5JCU=
+		xh6cVnBEhynoif28FJWoCMxfcmI=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaAVFoundation.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/ConvivaAVFoundation</key>
 		<data>
-		8cKJeqlBSElGz8/+d7uYbvGu78U=
+		VlPIM+QbTCtbRLiSP4Lr8T0Bj9Y=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Info.plist</key>
 		<data>
-		/6yVzy4o65UQ+vhvAmx5Ear0RsQ=
+		0ohrYie/hhdy9DBATdDtFBcJPt0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		K3FJXaeD9oKg5jotqwSN8jmGQBc=
+		jC8WKyZz65QBMiXh58JZFJ9mlMs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -110,11 +110,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		xSIOnUhtBcBMpb5WlI4BYjnezOk=
+		z9T6809+N2WJ2/snBlA9U8kt6Fg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeResources</key>
 		<data>
-		5u/PBs1QYQp3rcKWShYERSSyy20=
+		X/2D8LUdNyh4QBTEqmM/QL/4nQw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>tvos-arm64/ConvivaAVFoundation.framework/ConvivaAVFoundation</key>
 		<data>
-		m6f6V94NrXg/VhL42UsyJ5uFhGI=
+		TRnexMJynHrmg2igr4kZjqN7nsE=
 		</data>
 		<key>tvos-arm64/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>tvos-arm64/ConvivaAVFoundation.framework/Info.plist</key>
 		<data>
-		YImJgLEKEGs+cvR0S2sqRLLDhHw=
+		Xh722hsbZcr5NVxuxdzVP2AYvhw=
 		</data>
 		<key>tvos-arm64/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
 		<data>
@@ -154,7 +154,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/ConvivaAVFoundation</key>
 		<data>
-		EHZaKNPmSk7vabfm2iWZD1osiDU=
+		MgKLb+Nykx4lvnaQGxrftJDgY0U=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -162,7 +162,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Info.plist</key>
 		<data>
-		QbDHBMyYlVFmvMYaQYlYGVX/ypo=
+		Au2dVJtlB64N+eOv0mUSegZDLek=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
 		<data>
@@ -186,7 +186,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		VHCaNFzVqXzSnSx1guJIU33YGHI=
+		fQav8EF0xo2IZLP7g4BJYmRxG58=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -194,11 +194,11 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		EE46iArY8jlHvd2tvw90pyN5Xp0=
+		2Qpy9BhBy1bv7Wx51CQJCZW/sP8=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeResources</key>
 		<data>
-		6kZmigEuHONN5AQmaO1g3TtcSFk=
+		O5UMK+3oPG1CWnLQPv/mWLEDJCE=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -206,7 +206,7 @@
 		</data>
 		<key>xros-arm64/ConvivaAVFoundation.framework/ConvivaAVFoundation</key>
 		<data>
-		FkIMeB7pKPmGZwagwUfWZ2yxq7s=
+		C09T3npalERAo2QlQHTKgE+fQy8=
 		</data>
 		<key>xros-arm64/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -214,7 +214,7 @@
 		</data>
 		<key>xros-arm64/ConvivaAVFoundation.framework/Info.plist</key>
 		<data>
-		fRGVU5RRDU02FE7SkrJH69l6u/w=
+		EmVcrYlRG6ZrjxlAbju+4u2g9J0=
 		</data>
 		<key>xros-arm64/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
 		<data>
@@ -238,7 +238,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/ConvivaAVFoundation</key>
 		<data>
-		4c34/kM7ApMGS1ehsmp+/86+fIg=
+		ISmdry7oI9TnhoTFa9tsd1hUHRg=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
 		<data>
@@ -246,7 +246,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Info.plist</key>
 		<data>
-		/MAWKQb0dF75ii1bHmxN1gCBILI=
+		ySd9nDXsDZFkGBPlguUxYNdCjiI=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
 		<data>
@@ -270,7 +270,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		2kCmLVx9FP+Jx6ldy0BrEVR31i8=
+		Wi5MNWQLDVU1WpSVOoabs+veu34=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -278,11 +278,11 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		LK33c+eCRnHQAluaV8j6x5NxEC8=
+		WSGU3Ukxvjb/gXsZNWGxuTjNMeI=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeResources</key>
 		<data>
-		YxjC+9tcbqw4YIefH3Uhvb/tzn8=
+		Mimua1pa3G4f4B/UjRPZi87UFI4=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -295,11 +295,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Mba0NUJLuJPJwQI4EP/PIDTFSF0=
+			Ywf3iAdjFTnKiZsPSfREs6h79Ec=
 			</data>
 			<key>hash2</key>
 			<data>
-			oomJqdcDJbzmShBZ6eMVP6oSxqtV37VaFbJ0N7vpiog=
+			mcw4MwHixezISCxx/DcP7bQuM2KvLp9Wer5HZEhfsOY=
 			</data>
 		</dict>
 		<key>ios-arm64/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -317,11 +317,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			vgVWNsRL3WH4CVvjFHXMrq+HdjU=
+			fh3C4pU9K5z1U1EVZyYqL5CuibM=
 			</data>
 			<key>hash2</key>
 			<data>
-			vcLpwqCGjWeuYmji1l8HeZDFw/F2uu49HvEjpkt5Zp4=
+			mFQ4yCLzzCGII9JF2kgqpI3iE/E63uHrWkDiHQx2Pz0=
 			</data>
 		</dict>
 		<key>ios-arm64/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
@@ -408,11 +408,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			o/cYHCkgY/pyaxi5KAojtxesrvM=
+			/ePcbxQyVTXI7Z38Du7zAiFrAtc=
 			</data>
 			<key>hash2</key>
 			<data>
-			dHMVkpQPUVFii5VQUuTPKbTzCEcpdeubAj+v7IiIX3Y=
+			1JoI2Eo0lz50N+cuHX8EsWVI7qP+dNBVwBeNBdS/OyY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaAVFoundation.framework/Versions/A/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -474,11 +474,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			svKMp/89WpLE6MyJDyfbALe5JCU=
+			xh6cVnBEhynoif28FJWoCMxfcmI=
 			</data>
 			<key>hash2</key>
 			<data>
-			Zpi2thmpaim5DYbJvYIUy0qu6G2USTWMZokX/n7fFcc=
+			dV2ANd/tvWxJvk3gjkgzLPwdfZonMFWgvCTwnO0/yLY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaAVFoundation.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
@@ -501,11 +501,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			8cKJeqlBSElGz8/+d7uYbvGu78U=
+			VlPIM+QbTCtbRLiSP4Lr8T0Bj9Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			6mt2hWkMidT+0ATgFQ38PRj4MDlmO4HRJVGjQ2uRygc=
+			dkX5gvZrt6P147BbYl9NgDMByB5fcVjxNzCPCFUJ0Y8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -523,11 +523,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			/6yVzy4o65UQ+vhvAmx5Ear0RsQ=
+			0ohrYie/hhdy9DBATdDtFBcJPt0=
 			</data>
 			<key>hash2</key>
 			<data>
-			LxTiOUl9JujA1RANKtNCv0/3ZEoK6JzJ7qtC5zQB4oI=
+			rJdiUzJDFFiwCp/zObmbiOA7mQvq6WeeKx6Gx3D3icA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
@@ -589,11 +589,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			K3FJXaeD9oKg5jotqwSN8jmGQBc=
+			jC8WKyZz65QBMiXh58JZFJ9mlMs=
 			</data>
 			<key>hash2</key>
 			<data>
-			zUJFGlPewBuJClNGKMgETGS8B9eqhllc/RD8K6OEFK8=
+			SPzwbwtmoIJ+PLsiq6q4M/9gJ1OS7P6GtsxPpl1g3ek=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements</key>
@@ -611,22 +611,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xSIOnUhtBcBMpb5WlI4BYjnezOk=
+			z9T6809+N2WJ2/snBlA9U8kt6Fg=
 			</data>
 			<key>hash2</key>
 			<data>
-			gDIlKneKb1vFDxEoF3Bdfp56FmrGQdZtX+1bOZVqOPo=
+			aIDhjUmS/InJirUFX8UtfqA768fFgXnO26ko/6fB/es=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			5u/PBs1QYQp3rcKWShYERSSyy20=
+			X/2D8LUdNyh4QBTEqmM/QL/4nQw=
 			</data>
 			<key>hash2</key>
 			<data>
-			JTQvmml81UnNLqoeiB8oxhCepSWmri+f6ZHpBxh0skg=
+			8xuiIBx6gTTOuevIjlGfiVHEM57S9z5ePNyzIfuDZQc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeSignature</key>
@@ -644,11 +644,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			m6f6V94NrXg/VhL42UsyJ5uFhGI=
+			TRnexMJynHrmg2igr4kZjqN7nsE=
 			</data>
 			<key>hash2</key>
 			<data>
-			SZ4joPq4UX7NsRkss9bTUQzxPkOT5ClUklXSUt5goIA=
+			hkjWnDq+C/3HQBHXkjs23Syyca2FT6WTDKbvqaH26nM=
 			</data>
 		</dict>
 		<key>tvos-arm64/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -666,11 +666,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YImJgLEKEGs+cvR0S2sqRLLDhHw=
+			Xh722hsbZcr5NVxuxdzVP2AYvhw=
 			</data>
 			<key>hash2</key>
 			<data>
-			+AMct7gqhlY141xDBWFQkFTFCuMrf2Nnat+A5h6383o=
+			PTPcpHSzR2Bkz81o1uo4CWkr4a+0e16PmrxhWwyOCYQ=
 			</data>
 		</dict>
 		<key>tvos-arm64/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
@@ -732,11 +732,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			EHZaKNPmSk7vabfm2iWZD1osiDU=
+			MgKLb+Nykx4lvnaQGxrftJDgY0U=
 			</data>
 			<key>hash2</key>
 			<data>
-			cEiA42aJJr/dmUPfcOTWLVfq7UQ+pfIQqV47olmC2io=
+			Y82mW7klx0grCaU30SHw+5l8uWT9QuiWkZZRDwi2zUo=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -754,11 +754,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QbDHBMyYlVFmvMYaQYlYGVX/ypo=
+			Au2dVJtlB64N+eOv0mUSegZDLek=
 			</data>
 			<key>hash2</key>
 			<data>
-			ATeAJIZ9KpcrjwIlFu1hZr3VXR82pOdcL1vCFW90sKY=
+			a8qu8C5Y1OKFKQLxL0ie6OoaQdQxJajbBjRYn36o188=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
@@ -820,11 +820,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			VHCaNFzVqXzSnSx1guJIU33YGHI=
+			fQav8EF0xo2IZLP7g4BJYmRxG58=
 			</data>
 			<key>hash2</key>
 			<data>
-			g0vlU0Twg2Udm6oOKAKPhT+txHMET534si0yZBOmZQA=
+			GoBIqUQiphVNhlW8RJbc4LGfbC3Ra2OK+15MG+UGLYE=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements</key>
@@ -842,22 +842,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			EE46iArY8jlHvd2tvw90pyN5Xp0=
+			2Qpy9BhBy1bv7Wx51CQJCZW/sP8=
 			</data>
 			<key>hash2</key>
 			<data>
-			mryYRXMl8p5LPBSZefydPo/Ctmja7/8q23J4p6HMVyg=
+			0WfNx3YQiXXq63Cw5xXDKh69YEX4Q2ajANfQZieSO0k=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6kZmigEuHONN5AQmaO1g3TtcSFk=
+			O5UMK+3oPG1CWnLQPv/mWLEDJCE=
 			</data>
 			<key>hash2</key>
 			<data>
-			EG3R7kCd46kacn5voxFYYVhL5HGayRmtWF6g9WiwFI4=
+			oOzSJK1XPnNyip/HG4sZt6OhjGzyjzKftIYkuWH42UQ=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeSignature</key>
@@ -875,11 +875,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			FkIMeB7pKPmGZwagwUfWZ2yxq7s=
+			C09T3npalERAo2QlQHTKgE+fQy8=
 			</data>
 			<key>hash2</key>
 			<data>
-			LPpAMZeanNt35BdoRHEC03LeV4woMnk6gyIH1JF5G1o=
+			WAxqIyaTR0peY6UUX0ria7Kij37w1M3mt4agy6grbdM=
 			</data>
 		</dict>
 		<key>xros-arm64/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -897,11 +897,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			fRGVU5RRDU02FE7SkrJH69l6u/w=
+			EmVcrYlRG6ZrjxlAbju+4u2g9J0=
 			</data>
 			<key>hash2</key>
 			<data>
-			49HXjXii65I+JeIUPy+XrEyIxbAaeJjyeLTa0k8OZXs=
+			keaxyKathTLONocdX030PhYSaQE0ubjvY/WsBNKzSsk=
 			</data>
 		</dict>
 		<key>xros-arm64/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
@@ -963,11 +963,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4c34/kM7ApMGS1ehsmp+/86+fIg=
+			ISmdry7oI9TnhoTFa9tsd1hUHRg=
 			</data>
 			<key>hash2</key>
 			<data>
-			ACTm0rmXxbYZLiQPCOGbCXy/EdisCW65+g9X4GJcw8A=
+			/K2TNmsBf6RKV7R3tHUZ3ZWDMOQgRUceV8yXIkKAYKo=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Headers/ConvivaAVFoundation-umbrella.h</key>
@@ -985,11 +985,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			/MAWKQb0dF75ii1bHmxN1gCBILI=
+			ySd9nDXsDZFkGBPlguUxYNdCjiI=
 			</data>
 			<key>hash2</key>
 			<data>
-			xd8WQyXjKgVOneC+fiTHDVXyClY6U2x16p9AnCJcGQ0=
+			rWpdMlErXaxCEIy9ijDd07xGdnqirGnmIpt+zYEhEFs=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/Modules/module.modulemap</key>
@@ -1051,11 +1051,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			2kCmLVx9FP+Jx6ldy0BrEVR31i8=
+			Wi5MNWQLDVU1WpSVOoabs+veu34=
 			</data>
 			<key>hash2</key>
 			<data>
-			jvDFkNE0zwoph/uD9Ie0afEBufs+xeSuerelIu/FHJ4=
+			4rMnQfCmJSasur/S9bAGm81PkoFEFY3c3xW7yfk9Ymo=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeRequirements</key>
@@ -1073,22 +1073,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			LK33c+eCRnHQAluaV8j6x5NxEC8=
+			WSGU3Ukxvjb/gXsZNWGxuTjNMeI=
 			</data>
 			<key>hash2</key>
 			<data>
-			Gp/sweaUo5YtfuvdprYomfreFXG72KrKOIWDLr5Z+98=
+			4yWvuyXYCUmsUa3SCD01xZg1yvLLWJBaRdTJBDOzDw4=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			YxjC+9tcbqw4YIefH3Uhvb/tzn8=
+			Mimua1pa3G4f4B/UjRPZi87UFI4=
 			</data>
 			<key>hash2</key>
 			<data>
-			3MCFk1t/MJrKf0/k7HKwdmmmo+Njb/2KRuvu2LvkmNU=
+			2kxuAp9G1/lgPWMyZO13u2EsAS9OGHWaAdBMNbK4HIE=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaAVFoundation.framework/_CodeSignature/CodeSignature</key>
